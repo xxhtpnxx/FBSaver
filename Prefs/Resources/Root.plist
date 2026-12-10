@@ -1,0 +1,221 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>items</key>
+	<array>
+		<dict>
+			<key>cell</key>
+			<string>PSGroupCell</string>
+			<key>footerText</key>
+			<string>Chạy trong Facebook (cả bản clone) và Zalo. Mở lại app để áp dụng.</string>
+		</dict>
+		<dict>
+			<key>cell</key>
+			<string>PSSwitchCell</string>
+			<key>default</key>
+			<true/>
+			<key>key</key>
+			<string>enabled</string>
+			<key>label</key>
+			<string>Bật tweak</string>
+		</dict>
+		<dict>
+			<key>cell</key>
+			<string>PSGroupCell</string>
+			<key>footerText</key>
+			<string>Nút ở góc ảnh: tải nhanh các ảnh đang hiện. Nút trong menu "…" và nút nổi: tải đủ, tự mở và cuộn để lấy cả ảnh ẩn sau ô "+N".</string>
+			<key>label</key>
+			<string>Cách kích hoạt</string>
+		</dict>
+		<dict>
+			<key>cell</key>
+			<string>PSSwitchCell</string>
+			<key>default</key>
+			<true/>
+			<key>key</key>
+			<string>showButton</string>
+			<key>label</key>
+			<string>Hiện nút nổi</string>
+		</dict>
+		<dict>
+			<key>cell</key>
+			<string>PSSwitchCell</string>
+			<key>default</key>
+			<true/>
+			<key>key</key>
+			<string>postButtons</string>
+			<key>label</key>
+			<string>Nút ở góc ảnh bài viết</string>
+		</dict>
+		<dict>
+			<key>cell</key>
+			<string>PSSwitchCell</string>
+			<key>default</key>
+			<false/>
+			<key>key</key>
+			<string>shake</string>
+			<key>label</key>
+			<string>Lắc máy</string>
+		</dict>
+		<dict>
+			<key>cell</key>
+			<string>PSSwitchCell</string>
+			<key>default</key>
+			<false/>
+			<key>key</key>
+			<string>screenshot</string>
+			<key>label</key>
+			<string>Khi chụp màn hình</string>
+		</dict>
+		<dict>
+			<key>cell</key>
+			<string>PSSwitchCell</string>
+			<key>default</key>
+			<true/>
+			<key>key</key>
+			<string>postMenu</string>
+			<key>label</key>
+			<string>Nút trong menu "…"</string>
+		</dict>
+		<dict>
+			<key>cell</key>
+			<string>PSSwitchCell</string>
+			<key>default</key>
+			<true/>
+			<key>key</key>
+			<string>photoMenu</string>
+			<key>label</key>
+			<string>Nút khi giữ lâu vào ảnh</string>
+		</dict>
+		<dict>
+			<key>cell</key>
+			<string>PSGroupCell</string>
+			<key>footerText</key>
+			<string>Dưới Dynamic Island: nút căn giữa ngay dưới đảo, chỉ kéo được sang trái/phải.</string>
+			<key>label</key>
+			<string>Vị trí nút</string>
+		</dict>
+		<dict>
+			<key>cell</key>
+			<string>PSSegmentCell</string>
+			<key>default</key>
+			<integer>0</integer>
+			<key>key</key>
+			<string>positionMode</string>
+			<key>validTitles</key>
+			<array>
+				<string>Kéo thả tự do</string>
+				<string>Dưới Dynamic Island</string>
+			</array>
+			<key>validValues</key>
+			<array>
+				<integer>0</integer>
+				<integer>1</integer>
+			</array>
+		</dict>
+		<dict>
+			<key>cell</key>
+			<string>PSGroupCell</string>
+			<key>label</key>
+			<string>Kích thước nút</string>
+		</dict>
+		<dict>
+			<key>cell</key>
+			<string>PSSliderCell</string>
+			<key>default</key>
+			<real>40.0</real>
+			<key>key</key>
+			<string>buttonSize</string>
+			<key>max</key>
+			<real>64.0</real>
+			<key>min</key>
+			<real>24.0</real>
+			<key>showValue</key>
+			<true/>
+		</dict>
+		<dict>
+			<key>cell</key>
+			<string>PSGroupCell</string>
+			<key>footerText</key>
+			<string>Kéo sang trái để nút mờ hơn. Đổi xong quay lại Facebook là áp dụng ngay.</string>
+			<key>label</key>
+			<string>Độ đậm của nút</string>
+		</dict>
+		<dict>
+			<key>cell</key>
+			<string>PSSliderCell</string>
+			<key>default</key>
+			<real>0.9</real>
+			<key>key</key>
+			<string>buttonAlpha</string>
+			<key>max</key>
+			<real>1.0</real>
+			<key>min</key>
+			<real>0.1</real>
+			<key>showValue</key>
+			<true/>
+		</dict>
+		<dict>
+			<key>cell</key>
+			<string>PSGroupCell</string>
+			<key>label</key>
+			<string>Khi bấm nút</string>
+		</dict>
+		<dict>
+			<key>cell</key>
+			<string>PSSwitchCell</string>
+			<key>default</key>
+			<true/>
+			<key>key</key>
+			<string>saveToPhotos</string>
+			<key>label</key>
+			<string>Lưu vào app Ảnh</string>
+		</dict>
+		<dict>
+			<key>cell</key>
+			<string>PSSwitchCell</string>
+			<key>default</key>
+			<true/>
+			<key>key</key>
+			<string>copyToClipboard</string>
+			<key>label</key>
+			<string>Copy vào bộ nhớ tạm</string>
+		</dict>
+		<dict>
+			<key>cell</key>
+			<string>PSGroupCell</string>
+			<key>footerText</key>
+			<string>Chỉ lấy lưới ảnh của bài viết đang xem, bỏ qua ảnh bìa, avatar và ảnh của bài khác.</string>
+		</dict>
+		<dict>
+			<key>cell</key>
+			<string>PSSwitchCell</string>
+			<key>default</key>
+			<true/>
+			<key>key</key>
+			<string>postOnly</string>
+			<key>label</key>
+			<string>Chỉ lấy ảnh bài viết</string>
+		</dict>
+		<dict>
+			<key>cell</key>
+			<string>PSGroupCell</string>
+			<key>footerText</key>
+			<string>Bài có ô "+N": tự mở trình xem ảnh rồi lướt qua từng ảnh để lấy đủ. Đang mở ảnh toàn màn hình mà bấm nút thì luôn tự lướt lấy hết.</string>
+		</dict>
+		<dict>
+			<key>cell</key>
+			<string>PSSwitchCell</string>
+			<key>default</key>
+			<true/>
+			<key>key</key>
+			<string>autoOpen</string>
+			<key>label</key>
+			<string>Tự mở ảnh để lấy ảnh ẩn</string>
+		</dict>
+	</array>
+	<key>title</key>
+	<string>FBSaver</string>
+</dict>
+</plist>

@@ -1,9 +1,9 @@
 Package: com.you.fbsaver
 Name: FBSaver
-Version: 0.1.0
+Version: 1.0.3
 Architecture: iphoneos-arm64
-Description: Lưu toàn bộ ảnh đang hiển thị trong bài viết Facebook
+Description: Lưu và copy toàn bộ ảnh của bài viết trong Facebook (cả bản clone) và Zalo
 Maintainer: you
 Author: you
 Section: Tweaks
-Depends: mobilesubstrate
+Depends: mobilesubstrate, preferenceloader
