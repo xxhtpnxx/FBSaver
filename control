@@ -1,0 +1,9 @@
+Package: com.you.fbsaver
+Name: FBSaver
+Version: 0.1.0
+Architecture: iphoneos-arm64
+Description: Lưu toàn bộ ảnh đang hiển thị trong bài viết Facebook
+Maintainer: you
+Author: you
+Section: Tweaks
+Depends: mobilesubstrate
